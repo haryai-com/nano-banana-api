@@ -13,7 +13,7 @@
 | Nano Banana 2.1 | `gemini-nano-banana-2.1` | `1K`, `2K`, `4K` | OpenAI Images, Gemini generateContent, OpenAI Chat Completions |
 | Nano Banana 2 | `gemini-3.1-flash-image` | `1K`, `2K`, `4K` | OpenAI Images, Gemini generateContent, OpenAI Chat Completions |
 
-返回的图片都是 `b64_json`。`n` 只能是 1，一次出一张。编辑不支持蒙版，想改哪里，在提示词里用文字说清楚。
+`n` 只能是 1，一次出一张。编辑不支持蒙版，想改哪里，在提示词里用文字说清楚。
 
 ## 每张价格
 
@@ -46,7 +46,7 @@ curl https://api.haryai.com/v1/images/generations \
   -d '{"model": "gemini-nano-banana-2.1", "prompt": "A cup of green tea on a wooden table by a window, morning light", "size": "1536x1024"}'
 ```
 
-返回：`{"data": [{"b64_json": "…"}]}`。图片总是 `b64_json`，不会给链接。
+返回：`{"data": [{"b64_json": "…"}]}`。请求里传 `"response_format": "url"`，就会改为返回链接（`{"data": [{"url": "…"}]}`），链接一天后失效。
 
 - `size`：写成宽x高，会自动匹配最接近的画面比例和档位（`1024x1024` 是 1K 正方形，`1536x1024` 是 2K 3:2）。也可以直接传 `aspect_ratio`（`1:1`、`3:2`、`16:9`、`9:16` 等）和 `image_size`（`1K`、`2K`、`4K`）。什么都不传时，出图都是 1K：新生成的是正方形，编辑的跟原图比例一样。
 - `n`：只能是 1，一次出一张。
@@ -103,7 +103,7 @@ Nano Banana 2.1 1K $0.0168，2K $0.0252，4K $0.0567（官方价 1K $0.0336，2K
 
 ### 返回的是链接还是图片本身？
 
-是图片本身，格式是 `b64_json`。Nano Banana 不会返回链接，自己解码存成文件，没有过期的问题。
+默认是图片本身，格式是 `b64_json`。把 `response_format` 设为 `url` 就会返回链接，链接一天后失效，要在失效前下载。
 
 ### 一次请求能拿几张图？
 
@@ -170,6 +170,6 @@ Nano Banana 2.1 和 2 按 token 计费：每张输出图片按尺寸收固定的
 
 MIT，见 [LICENSE](LICENSE)。
 
-价格截至 2026-11-27。
+价格截至 2026-11-30。
 
-<!-- 2026-11-27 由 HaryAI 的价格目录和 https://haryai.com/docs/image.md 生成，请勿手改。 -->
+<!-- 2026-11-30 由 HaryAI 的价格目录和 https://haryai.com/docs/image.md 生成，请勿手改。 -->

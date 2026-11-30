@@ -13,7 +13,7 @@ This repo shows how to call it: curl, short Python and Node scripts, and answers
 | Nano Banana 2.1 | `gemini-nano-banana-2.1` | `1K`, `2K`, `4K` | OpenAI Images, Gemini generateContent, OpenAI Chat Completions |
 | Nano Banana 2 | `gemini-3.1-flash-image` | `1K`, `2K`, `4K` | OpenAI Images, Gemini generateContent, OpenAI Chat Completions |
 
-Replies are always `b64_json`. `n` is always 1, one image per request. There is no mask for edits: describe the change in the prompt instead.
+`n` is always 1, one image per request. There is no mask for edits: describe the change in the prompt instead.
 
 ## Price per image
 
@@ -46,7 +46,7 @@ curl https://api.haryai.com/v1/images/generations \
   -d '{"model": "gemini-nano-banana-2.1", "prompt": "A cup of green tea on a wooden table by a window, morning light", "size": "1536x1024"}'
 ```
 
-Reply: `{"data": [{"b64_json": "…"}]}`. The image always comes back as `b64_json`, never as a URL.
+Reply: `{"data": [{"b64_json": "…"}]}`. Send `"response_format": "url"` to get a link instead (`{"data": [{"url": "…"}]}`); it expires after a day.
 
 - `size`: `WIDTHxHEIGHT` picks the nearest aspect ratio and tier (`1024x1024` is 1K square, `1536x1024` is 2K 3:2). Or send `aspect_ratio` (`1:1`, `3:2`, `16:9`, `9:16`, …) and `image_size` (`1K`, `2K`, `4K`) directly. Without any of them: 1K, square for a new image, the shape of the input image for an edit.
 - `n`: 1 only.
@@ -103,7 +103,7 @@ Yes, with `POST /v1/images/edits`, multipart, the same as OpenAI's own edit endp
 
 ### Do I get a link back, or the image itself?
 
-The image itself, as `b64_json`. Nano Banana never returns a URL, so decode and save the bytes yourself; there is nothing that expires.
+The image itself, as `b64_json`. Send `"response_format": "url"` for a link instead; it expires after a day, so download it before then.
 
 ### How many images can I get per request?
 
@@ -170,6 +170,6 @@ Details: [docs/image.md](https://haryai.com/docs/image.md).
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-11-27.
+Prices as of 2026-11-30.
 
-<!-- Generated on 2026-11-27 from HaryAI's price catalog and https://haryai.com/docs/image.md. Don't edit by hand. -->
+<!-- Generated on 2026-11-30 from HaryAI's price catalog and https://haryai.com/docs/image.md. Don't edit by hand. -->
