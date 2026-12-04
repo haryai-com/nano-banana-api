@@ -170,6 +170,6 @@ Nano Banana 2.1 和 2 按 token 计费：每张输出图片按尺寸收固定的
 
 MIT，见 [LICENSE](LICENSE)。
 
-价格截至 2026-11-30。
+价格截至 2026-12-04。
 
-<!-- 2026-11-30 由 HaryAI 的价格目录和 https://haryai.com/docs/image.md 生成，请勿手改。 -->
+<!-- 2026-12-04 由 HaryAI 的价格目录和 https://haryai.com/docs/image.md 生成，请勿手改。 -->
