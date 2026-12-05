@@ -170,6 +170,6 @@ Details: [docs/image.md](https://haryai.com/docs/image.md).
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-12-04.
+Prices as of 2026-12-06.
 
-<!-- Generated on 2026-12-04 from HaryAI's price catalog and https://haryai.com/docs/image.md. Don't edit by hand. -->
+<!-- Generated on 2026-12-06 from HaryAI's price catalog and https://haryai.com/docs/image.md. Don't edit by hand. -->
