@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-Use Nano Banana 2.1 and Nano Banana 2 through [HaryAI](https://haryai.com/en/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) at 50% off Google's official price. No Google Cloud account needed: one HaryAI key is enough. Both work with OpenAI's images API (`/v1/images/generations`, `/v1/images/edits`) and the OpenAI SDKs: point the base URL at `https://api.haryai.com/v1`, pass a Nano Banana model name, and nothing else in your code changes. Both also work with Gemini's own `generateContent`.
+Use Nano Banana 2.1 and Nano Banana 2 through [HaryAI](https://haryai.com/en/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) at 50% off Google's official price. No Google Cloud account needed. HaryAI is the model store for builders, AI filmmakers and dreamers, with video, image and chat models below their official prices. Both work with OpenAI's images API (`/v1/images/generations`, `/v1/images/edits`) and the OpenAI SDKs: point the base URL at `https://api.haryai.com/v1`, pass a Nano Banana model name, and nothing else in your code changes. Both also work with Gemini's own `generateContent`.
 
 This repo shows how to call it: curl, short Python and Node scripts, and answers to common questions. The full reference is [docs/image.md](https://haryai.com/docs/image.md).
 
@@ -129,7 +129,7 @@ Guide: [Nano Banana 2.1](https://haryai.com/en/nano-banana-2-1?utm_source=github
 
 ### Does Gemini's own format work too?
 
-Yes, on the same key and the same balance. Base URL: `https://api.haryai.com/v1beta`. The key goes in `x-goog-api-key` (or `Authorization: Bearer`).
+Yes, with your HaryAI key. Base URL: `https://api.haryai.com/v1beta`. The key goes in `x-goog-api-key` (or `Authorization: Bearer`).
 
 ```sh
 curl https://api.haryai.com/v1beta/models/gemini-nano-banana-2.1:generateContent \
@@ -170,6 +170,6 @@ Details: [docs/image.md](https://haryai.com/docs/image.md).
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-12-06.
+Prices as of 2026-12-09.
 
-<!-- Generated on 2026-12-06 from HaryAI's price catalog and https://haryai.com/docs/image.md. Don't edit by hand. -->
+<!-- Generated on 2026-12-09 from HaryAI's price catalog and https://haryai.com/docs/image.md. Don't edit by hand. -->

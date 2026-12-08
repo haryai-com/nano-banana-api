@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-在 [HaryAI](https://haryai.com/zh/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) 用 Nano Banana 2.1 和 Nano Banana 2，价格是 Google 官方价 5 折。不用开 Google Cloud 账号，一个 HaryAI 的 key 就够了。两个模型都支持 OpenAI 的图片接口（`/v1/images/generations`、`/v1/images/edits`）和 OpenAI 的 SDK：接口地址填 `https://api.haryai.com/v1`，模型名换成 Nano Banana 的名字，代码其它地方不用改。两个模型也支持 Gemini 自己的 `generateContent` 格式。
+在 [HaryAI](https://haryai.com/zh/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) 用 Nano Banana 2.1 和 Nano Banana 2，价格是 Google 官方价 5 折。不用开 Google Cloud 账号。HaryAI 是超创、AI 导演和独立开发者的模型超市，视频、图片和对话模型都比官方价便宜。两个模型都支持 OpenAI 的图片接口（`/v1/images/generations`、`/v1/images/edits`）和 OpenAI 的 SDK：接口地址填 `https://api.haryai.com/v1`，模型名换成 Nano Banana 的名字，代码其它地方不用改。两个模型也支持 Gemini 自己的 `generateContent` 格式。
 
 这个仓库讲怎么调用：curl 示例、Python 和 Node 的小脚本，还有常见问题的回答。完整接口文档见 [docs/image.md](https://haryai.com/docs/image.md)。
 
@@ -129,7 +129,7 @@ Nano Banana 2.1 1K $0.0168，2K $0.0252，4K $0.0567（官方价 1K $0.0336，2K
 
 ### Gemini 自己的格式也能用吗？
 
-能，用同一个 key、同一份余额。接口地址是 `https://api.haryai.com/v1beta`，key 放在 `x-goog-api-key` 请求头里（也可以用 `Authorization: Bearer`）。
+能，用你的 HaryAI key 就行。接口地址是 `https://api.haryai.com/v1beta`，key 放在 `x-goog-api-key` 请求头里（也可以用 `Authorization: Bearer`）。
 
 ```sh
 curl https://api.haryai.com/v1beta/models/gemini-nano-banana-2.1:generateContent \
@@ -170,6 +170,6 @@ Nano Banana 2.1 和 2 按 token 计费：每张输出图片按尺寸收固定的
 
 MIT，见 [LICENSE](LICENSE)。
 
-价格截至 2026-12-06。
+价格截至 2026-12-09。
 
-<!-- 2026-12-06 由 HaryAI 的价格目录和 https://haryai.com/docs/image.md 生成，请勿手改。 -->
+<!-- 2026-12-09 由 HaryAI 的价格目录和 https://haryai.com/docs/image.md 生成，请勿手改。 -->
