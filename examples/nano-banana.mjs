@@ -19,7 +19,7 @@ if (!key) {
 }
 
 const client = new OpenAI({ baseURL: "https://api.haryai.com/v1", apiKey: key });
-const model = "gemini-nano-banana-2.1";
+const model = "gemini-nano-banana-3";
 
 // 1. Generate. Replies are always b64_json; n is always 1.
 const image = await client.images.generate({

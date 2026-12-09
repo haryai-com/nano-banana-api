@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-Use Nano Banana 2.1 and Nano Banana 2 through [HaryAI](https://haryai.com/en/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) at 50% off Google's official price. No Google Cloud account needed. HaryAI is the model store for builders, AI filmmakers and dreamers, with video, image and chat models below their official prices. Both work with OpenAI's images API (`/v1/images/generations`, `/v1/images/edits`) and the OpenAI SDKs: point the base URL at `https://api.haryai.com/v1`, pass a Nano Banana model name, and nothing else in your code changes. Both also work with Gemini's own `generateContent`.
+Use Nano Banana 3, Nano Banana 2.1 and Nano Banana 2 through [HaryAI](https://haryai.com/en/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) at 50% off Google's official price. No Google Cloud account needed. HaryAI is the model store for builders, AI filmmakers and dreamers, with video, image and chat models below their official prices. All of them work with OpenAI's images API (`/v1/images/generations`, `/v1/images/edits`) and the OpenAI SDKs: point the base URL at `https://api.haryai.com/v1`, pass a Nano Banana model name, and nothing else in your code changes. They also work with Gemini's own `generateContent`.
 
 This repo shows how to call it: curl, short Python and Node scripts, and answers to common questions. The full reference is [docs/image.md](https://haryai.com/docs/image.md).
 
@@ -10,6 +10,7 @@ This repo shows how to call it: curl, short Python and Node scripts, and answers
 
 | Model | Model id | Sizes | Works with |
 |---|---|---|---|
+| Nano Banana 3 | `gemini-nano-banana-3` | `1K`, `2K`, `4K` | OpenAI Images, Gemini generateContent, OpenAI Chat Completions |
 | Nano Banana 2.1 | `gemini-nano-banana-2.1` | `1K`, `2K`, `4K` | OpenAI Images, Gemini generateContent, OpenAI Chat Completions |
 | Nano Banana 2 | `gemini-3.1-flash-image` | `1K`, `2K`, `4K` | OpenAI Images, Gemini generateContent, OpenAI Chat Completions |
 
@@ -21,6 +22,9 @@ US dollars. 50% off Google's official price, paid from your HaryAI balance. A re
 
 | Model | Size | Official | HaryAI |
 |---|---|---|---|
+| Nano Banana 3 | 1K | $0.0336 | $0.0168 |
+| Nano Banana 3 | 2K | $0.0504 | $0.0252 |
+| Nano Banana 3 | 4K | $0.1134 | $0.0567 |
 | Nano Banana 2.1 | 1K | $0.0336 | $0.0168 |
 | Nano Banana 2.1 | 2K | $0.0504 | $0.0252 |
 | Nano Banana 2.1 | 4K | $0.1134 | $0.0567 |
@@ -28,7 +32,7 @@ US dollars. 50% off Google's official price, paid from your HaryAI balance. A re
 | Nano Banana 2 | 2K | $0.1008 | $0.0504 |
 | Nano Banana 2 | 4K | $0.1512 | $0.0756 |
 
-Nano Banana 2.1 is Google's replacement for Nano Banana 2. On HaryAI, at 1K and 2K it costs half as much as Nano Banana 2; at 4K it costs 75% as much as Nano Banana 2. Current prices: [Pricing](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api).
+Nano Banana 3 is Google's newest Nano Banana, released December 8, 2026. On HaryAI, it costs the same as Nano Banana 2.1 at every size; it costs half as much as Nano Banana 2 at 1K and 2K, costs 75% as much as Nano Banana 2 at 4K. Current prices: [Pricing](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api).
 
 ## Quick start
 
@@ -43,7 +47,7 @@ Image generation is synchronous: one request returns the image.
 curl https://api.haryai.com/v1/images/generations \
   -H "Authorization: Bearer $HARYAI_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"model": "gemini-nano-banana-2.1", "prompt": "A cup of green tea on a wooden table by a window, morning light", "size": "1536x1024"}'
+  -d '{"model": "gemini-nano-banana-3", "prompt": "A cup of green tea on a wooden table by a window, morning light", "size": "1536x1024"}'
 ```
 
 Reply: `{"data": [{"b64_json": "…"}]}`. Send `"response_format": "url"` to get a link instead (`{"data": [{"url": "…"}]}`); it expires after a day.
@@ -58,7 +62,7 @@ Reply: `{"data": [{"b64_json": "…"}]}`. Send `"response_format": "url"` to get
 ```sh
 curl https://api.haryai.com/v1/images/edits \
   -H "Authorization: Bearer $HARYAI_KEY" \
-  -F model=gemini-nano-banana-2.1 \
+  -F model=gemini-nano-banana-3 \
   -F "prompt=Make the cup bright red, keep everything else the same." \
   -F "image=@photo.png"
 ```
@@ -87,11 +91,11 @@ node examples/nano-banana.mjs
 
 ### How do I call the Nano Banana API with the OpenAI SDK?
 
-Point the OpenAI SDK's base URL at `https://api.haryai.com/v1` and your HaryAI key as the API key, then call `client.images.generate(model="gemini-nano-banana-2.1", prompt=..., size=...)` or `client.images.edit(model=..., image=..., prompt=...)`. Nothing else in your code changes. Tools that only speak curl use the same paths, `/v1/images/generations` and `/v1/images/edits`.
+Point the OpenAI SDK's base URL at `https://api.haryai.com/v1` and your HaryAI key as the API key, then call `client.images.generate(model="gemini-nano-banana-3", prompt=..., size=...)` or `client.images.edit(model=..., image=..., prompt=...)`. Nothing else in your code changes. Tools that only speak curl use the same paths, `/v1/images/generations` and `/v1/images/edits`.
 
 ### How much does the Nano Banana API cost per image?
 
-Nano Banana 2.1: 1K $0.0168, 2K $0.0252, 4K $0.0567 (official 1K $0.0336, 2K $0.0504, 4K $0.1134). Nano Banana 2: 1K $0.0336, 2K $0.0504, 4K $0.0756 (official 1K $0.0672, 2K $0.1008, 4K $0.1512). That is 50% off Google's official price.
+Nano Banana 3: 1K $0.0168, 2K $0.0252, 4K $0.0567 (official 1K $0.0336, 2K $0.0504, 4K $0.1134). Nano Banana 2.1: 1K $0.0168, 2K $0.0252, 4K $0.0567 (official 1K $0.0336, 2K $0.0504, 4K $0.1134). Nano Banana 2: 1K $0.0336, 2K $0.0504, 4K $0.0756 (official 1K $0.0672, 2K $0.1008, 4K $0.1512). That is 50% off Google's official price.
 
 ### Do I need a Google Cloud or Gemini account?
 
@@ -113,9 +117,9 @@ One. `n` is always 1. For more, send several requests at once.
 
 Any tool that lets you set an OpenAI base URL and type a model name yourself can use it: for example the OpenAI Python and Node SDKs. A tool that only offers its own fixed list of OpenAI models, with no base URL field, can't reach Nano Banana.
 
-### Nano Banana 2.1 vs Nano Banana 2: which should I use?
+### Nano Banana 3, Nano Banana 2.1 and Nano Banana 2: which should I use?
 
-Nano Banana 2.1 for new work. Google made it the replacement for Nano Banana 2, and it is better at design, editing and keeping faces consistent. It is also cheaper: at 1K and 2K it costs half as much as Nano Banana 2; at 4K it costs 75% as much as Nano Banana 2. Nano Banana 2 stays for anyone already using it.
+Nano Banana 3 for new work: it is Google's newest, and words on posters, cards and screens come out as written, in Chinese as well as English. On HaryAI, it costs the same as Nano Banana 2.1 at every size; it costs half as much as Nano Banana 2 at 1K and 2K, costs 75% as much as Nano Banana 2 at 4K. Nano Banana 2.1 and Nano Banana 2 stay for anyone already using them.
 
 ### Is a failed request charged?
 
@@ -123,16 +127,16 @@ No. A request that the model's content moderation turns down, or that fails for 
 
 ### How do I use it from Claude Code or Codex?
 
-Send your agent the prompt from your account page once. Then just say “draw with Nano Banana 2.1: …”. The prompt is on your [account page](https://haryai.com/en/dashboard?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api): it installs the HaryAI skill and saves your key.
+Send your agent the prompt from your account page once. Then just say “draw with Nano Banana 3: …”. The prompt is on your [account page](https://haryai.com/en/dashboard?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api): it installs the HaryAI skill and saves your key.
 
-Guide: [Nano Banana 2.1](https://haryai.com/en/nano-banana-2-1?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api).
+Guide: [Nano Banana 3](https://haryai.com/en/nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api).
 
 ### Does Gemini's own format work too?
 
 Yes, with your HaryAI key. Base URL: `https://api.haryai.com/v1beta`. The key goes in `x-goog-api-key` (or `Authorization: Bearer`).
 
 ```sh
-curl https://api.haryai.com/v1beta/models/gemini-nano-banana-2.1:generateContent \
+curl https://api.haryai.com/v1beta/models/gemini-nano-banana-3:generateContent \
   -H "x-goog-api-key: $HARYAI_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -143,7 +147,7 @@ curl https://api.haryai.com/v1beta/models/gemini-nano-banana-2.1:generateContent
 
 ### How is billing calculated?
 
-Nano Banana 2.1 and 2: per token. An output image is a fixed number of tokens per size (2.1: 1K 1,120, 2K 1,680, 4K 3,780; 2: 1K 1,120, 2K 1,680, 4K 2,520); input text and images are billed as input tokens. Nano Banana 2.1 thinks before it draws; those tokens are billed as text output (about a tenth on top of a 2K image). Upstream refusals (a bad field, a prompt or image the model's content moderation blocks) come back with the upstream message and are not charged.
+Nano Banana: per token. An output image is a fixed number of tokens per size (3 and 2.1: 1K 1,120, 2K 1,680, 4K 3,780; 2: 1K 1,120, 2K 1,680, 4K 2,520); input text is billed as input tokens, and each reference image as 1,120 input tokens. Nano Banana 3 and 2.1 think before they draw; those tokens are billed as text output (on a 2K image, about a tenth for 2.1 and a tenth to a quarter for 3). Upstream refusals (a bad field, a prompt or image the model's content moderation blocks) come back with the upstream message and are not charged.
 
 ### What do the errors mean?
 
@@ -157,7 +161,7 @@ Details: [docs/image.md](https://haryai.com/docs/image.md).
 
 ## Links
 
-- [Nano Banana in OpenAI format](https://haryai.com/en/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api), [Nano Banana 2.1](https://haryai.com/en/nano-banana-2-1?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api), [Nano Banana 2](https://haryai.com/en/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api)
+- [Nano Banana in OpenAI format](https://haryai.com/en/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api), [Nano Banana 3](https://haryai.com/en/nano-banana-3?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api), [Nano Banana 2.1](https://haryai.com/en/nano-banana-2-1?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api), [Nano Banana 2](https://haryai.com/en/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api)
 - [Pricing](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api)
 - [Image API reference](https://haryai.com/docs/image.md), [llms.txt](https://haryai.com/llms.txt)
 - [seedance-2.5-api](https://github.com/haryai-com/seedance-2.5-api): the Seedance 2.5 video API through HaryAI

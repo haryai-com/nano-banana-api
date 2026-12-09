@@ -21,7 +21,7 @@ if not key:
     sys.exit("Set HARYAI_KEY to your HaryAI API key.")
 
 client = OpenAI(base_url="https://api.haryai.com/v1", api_key=key)
-model = "gemini-nano-banana-2.1"
+model = "gemini-nano-banana-3"
 
 # 1. Generate. Replies are always b64_json; n is always 1.
 image = client.images.generate(
