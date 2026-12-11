@@ -174,6 +174,6 @@ Nano Banana 按 token 计费：每张输出图片按尺寸收固定的 token 数
 
 MIT，见 [LICENSE](LICENSE)。
 
-价格截至 2026-12-09。
+价格截至 2026-12-11。
 
-<!-- 2026-12-09 由 HaryAI 的价格目录和 https://haryai.com/docs/image.md 生成，请勿手改。 -->
+<!-- 2026-12-11 由 HaryAI 的价格目录和 https://haryai.com/docs/image.md 生成，请勿手改。 -->
