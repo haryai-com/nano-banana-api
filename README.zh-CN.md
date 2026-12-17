@@ -36,7 +36,7 @@ Nano Banana 3 是 Google 最新的 Nano Banana，2026 年 12 月 8 日发布。�
 
 ## 快速开始
 
-1. 在 [haryai.com](https://haryai.com/zh/signup?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) 注册。新账号验证邮箱后送 $0.35 余额，够出大约 20 张图。
+1. 在 [haryai.com](https://haryai.com/zh/signup?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) 注册。
 2. 在账户页复制 API key，设成环境变量：`export HARYAI_KEY=...`
 
 图片生成是同步的：一个请求直接返回图片。
@@ -174,6 +174,6 @@ Nano Banana 按 token 计费：每张输出图片按尺寸收固定的 token 数
 
 MIT，见 [LICENSE](LICENSE)。
 
-价格截至 2026-12-17。
+价格截至 2026-12-18。
 
-<!-- 2026-12-17 由 HaryAI 的价格目录和 https://haryai.com/docs/image.md 生成，请勿手改。 -->
+<!-- 2026-12-18 由 HaryAI 的价格目录和 https://haryai.com/docs/image.md 生成，请勿手改。 -->

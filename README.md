@@ -36,7 +36,7 @@ Nano Banana 3 is Google's newest Nano Banana, released December 8, 2026. On Hary
 
 ## Quick start
 
-1. Sign up at [haryai.com](https://haryai.com/en/signup?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api). A verified new account gets $0.35 of balance, enough for about 20 images.
+1. Sign up at [haryai.com](https://haryai.com/en/signup?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api).
 2. Copy your API key from the account page and set it: `export HARYAI_KEY=...`
 
 Image generation is synchronous: one request returns the image.
@@ -174,6 +174,6 @@ Details: [docs/image.md](https://haryai.com/docs/image.md).
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-12-17.
+Prices as of 2026-12-18.
 
-<!-- Generated on 2026-12-17 from HaryAI's price catalog and https://haryai.com/docs/image.md. Don't edit by hand. -->
+<!-- Generated on 2026-12-18 from HaryAI's price catalog and https://haryai.com/docs/image.md. Don't edit by hand. -->
