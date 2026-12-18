@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-在 [HaryAI](https://haryai.com/zh/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) 用 Nano Banana 3、Nano Banana 2.1 和 Nano Banana 2，价格是 Google 官方价 5 折。不用开 Google Cloud 账号。HaryAI 是超创、AI 导演和独立开发者的模型超市，视频、图片和对话模型都比官方价便宜。这几个模型都支持 OpenAI 的图片接口（`/v1/images/generations`、`/v1/images/edits`）和 OpenAI 的 SDK：接口地址填 `https://api.haryai.com/v1`，模型名换成 Nano Banana 的名字，代码其它地方不用改。它们也支持 Gemini 自己的 `generateContent` 格式。
+在 [HaryAI](https://haryai.com/zh/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) 用 Nano Banana 3、Nano Banana 2.1 和 Nano Banana 2，价格是 Google 官方价 5 折起。不用开 Google Cloud 账号。HaryAI 是超创、AI 导演和独立开发者的模型超市，视频、图片和对话模型都比官方价便宜。这几个模型都支持 OpenAI 的图片接口（`/v1/images/generations`、`/v1/images/edits`）和 OpenAI 的 SDK：接口地址填 `https://api.haryai.com/v1`，模型名换成 Nano Banana 的名字，代码其它地方不用改。它们也支持 Gemini 自己的 `generateContent` 格式。
 
 这个仓库讲怎么调用：curl 示例、Python 和 Node 的小脚本，还有常见问题的回答。完整接口文档见 [docs/image.md](https://haryai.com/docs/image.md)。
 
@@ -18,13 +18,13 @@
 
 ## 每张价格
 
-单位美元，是 Google 官方价的 5 折，从 HaryAI 余额扣费。请求失败不扣费。
+单位美元，Google 官方价 5 折起，从 HaryAI 余额扣费。请求失败不扣费。
 
 | 模型 | 尺寸 | 官方价 | HaryAI |
 |---|---|---|---|
-| Nano Banana 3 | 1K | $0.0336 | $0.0168 |
-| Nano Banana 3 | 2K | $0.0504 | $0.0252 |
-| Nano Banana 3 | 4K | $0.1134 | $0.0567 |
+| Nano Banana 3 | 1K | $0.0336 | $0.0319 |
+| Nano Banana 3 | 2K | $0.0504 | $0.0479 |
+| Nano Banana 3 | 4K | $0.1134 | $0.1077 |
 | Nano Banana 2.1 | 1K | $0.0336 | $0.0168 |
 | Nano Banana 2.1 | 2K | $0.0504 | $0.0252 |
 | Nano Banana 2.1 | 4K | $0.1134 | $0.0567 |
@@ -32,7 +32,7 @@
 | Nano Banana 2 | 2K | $0.1008 | $0.0504 |
 | Nano Banana 2 | 4K | $0.1512 | $0.0756 |
 
-Nano Banana 3 是 Google 最新的 Nano Banana，2026 年 12 月 8 日发布。在 HaryAI 上，Nano Banana 3 每个尺寸都和 Nano Banana 2.1 同价；1K、2K 的价格是 Nano Banana 2 的一半，4K 的价格是 Nano Banana 2 的 75%。最新价格见 [价格](https://haryai.com/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api)。
+Nano Banana 3 是 Google 最新的 Nano Banana，2026 年 12 月 8 日发布。在 HaryAI 上，Nano Banana 3 每个尺寸的价格是 Nano Banana 2.1 的 1.9 倍；1K、2K 的价格是 Nano Banana 2 的 95%，4K 的价格是 Nano Banana 2 的 1.4 倍。最新价格见 [价格](https://haryai.com/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api)。
 
 ## 快速开始
 
@@ -95,7 +95,7 @@ node examples/nano-banana.mjs
 
 ### Nano Banana API 每张图多少钱？
 
-Nano Banana 3 1K $0.0168，2K $0.0252，4K $0.0567（官方价 1K $0.0336，2K $0.0504，4K $0.1134）。Nano Banana 2.1 1K $0.0168，2K $0.0252，4K $0.0567（官方价 1K $0.0336，2K $0.0504，4K $0.1134）。Nano Banana 2 1K $0.0336，2K $0.0504，4K $0.0756（官方价 1K $0.0672，2K $0.1008，4K $0.1512）。是 Google 官方价的 5 折。
+Nano Banana 3 1K $0.0319，2K $0.0479，4K $0.1077（官方价 1K $0.0336，2K $0.0504，4K $0.1134）。Nano Banana 2.1 1K $0.0168，2K $0.0252，4K $0.0567（官方价 1K $0.0336，2K $0.0504，4K $0.1134）。Nano Banana 2 1K $0.0336，2K $0.0504，4K $0.0756（官方价 1K $0.0672，2K $0.1008，4K $0.1512）。对比 Google 官方价：Nano Banana 3 95 折，Nano Banana 2.1 5 折，Nano Banana 2 5 折。
 
 ### 需要开 Google Cloud 或 Gemini 账号吗？
 
@@ -119,7 +119,7 @@ Nano Banana 3 1K $0.0168，2K $0.0252，4K $0.0567（官方价 1K $0.0336，2K $
 
 ### Nano Banana 3、Nano Banana 2.1 和 Nano Banana 2 该选哪个？
 
-新项目选 Nano Banana 3。它是 Google 最新的 Nano Banana，海报、卡片和界面上的字，写什么就出什么，中文也一样。在 HaryAI 上，Nano Banana 3 每个尺寸都和 Nano Banana 2.1 同价；1K、2K 的价格是 Nano Banana 2 的一半，4K 的价格是 Nano Banana 2 的 75%。已经在用 Nano Banana 2.1 和 Nano Banana 2 的，可以继续用。
+新项目选 Nano Banana 3。它是 Google 最新的 Nano Banana，海报、卡片和界面上的字，写什么就出什么，中文也一样。在 HaryAI 上，Nano Banana 3 每个尺寸的价格是 Nano Banana 2.1 的 1.9 倍；1K、2K 的价格是 Nano Banana 2 的 95%，4K 的价格是 Nano Banana 2 的 1.4 倍。Nano Banana 2.1 更便宜，适合大批量出图。已经在用 Nano Banana 2.1 和 Nano Banana 2 的，可以继续用。
 
 ### 生成失败扣钱吗？
 

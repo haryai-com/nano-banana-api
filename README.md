@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-Use Nano Banana 3, Nano Banana 2.1 and Nano Banana 2 through [HaryAI](https://haryai.com/en/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) at 50% off Google's official price. No Google Cloud account needed. HaryAI is the model store for builders, AI filmmakers and dreamers, with video, image and chat models below their official prices. All of them work with OpenAI's images API (`/v1/images/generations`, `/v1/images/edits`) and the OpenAI SDKs: point the base URL at `https://api.haryai.com/v1`, pass a Nano Banana model name, and nothing else in your code changes. They also work with Gemini's own `generateContent`.
+Use Nano Banana 3, Nano Banana 2.1 and Nano Banana 2 through [HaryAI](https://haryai.com/en/nano-banana-openai-api?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api) at up to 50% off Google's official price. No Google Cloud account needed. HaryAI is the model store for builders, AI filmmakers and dreamers, with video, image and chat models below their official prices. All of them work with OpenAI's images API (`/v1/images/generations`, `/v1/images/edits`) and the OpenAI SDKs: point the base URL at `https://api.haryai.com/v1`, pass a Nano Banana model name, and nothing else in your code changes. They also work with Gemini's own `generateContent`.
 
 This repo shows how to call it: curl, short Python and Node scripts, and answers to common questions. The full reference is [docs/image.md](https://haryai.com/docs/image.md).
 
@@ -18,13 +18,13 @@ This repo shows how to call it: curl, short Python and Node scripts, and answers
 
 ## Price per image
 
-US dollars. 50% off Google's official price, paid from your HaryAI balance. A request that fails is not charged.
+US dollars. Up to 50% off Google's official price, paid from your HaryAI balance. A request that fails is not charged.
 
 | Model | Size | Official | HaryAI |
 |---|---|---|---|
-| Nano Banana 3 | 1K | $0.0336 | $0.0168 |
-| Nano Banana 3 | 2K | $0.0504 | $0.0252 |
-| Nano Banana 3 | 4K | $0.1134 | $0.0567 |
+| Nano Banana 3 | 1K | $0.0336 | $0.0319 |
+| Nano Banana 3 | 2K | $0.0504 | $0.0479 |
+| Nano Banana 3 | 4K | $0.1134 | $0.1077 |
 | Nano Banana 2.1 | 1K | $0.0336 | $0.0168 |
 | Nano Banana 2.1 | 2K | $0.0504 | $0.0252 |
 | Nano Banana 2.1 | 4K | $0.1134 | $0.0567 |
@@ -32,7 +32,7 @@ US dollars. 50% off Google's official price, paid from your HaryAI balance. A re
 | Nano Banana 2 | 2K | $0.1008 | $0.0504 |
 | Nano Banana 2 | 4K | $0.1512 | $0.0756 |
 
-Nano Banana 3 is Google's newest Nano Banana, released December 8, 2026. On HaryAI, it costs the same as Nano Banana 2.1 at every size; it costs half as much as Nano Banana 2 at 1K and 2K, costs 75% as much as Nano Banana 2 at 4K. Current prices: [Pricing](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api).
+Nano Banana 3 is Google's newest Nano Banana, released December 8, 2026. On HaryAI, it costs 1.9 times as much as Nano Banana 2.1 at every size; it costs 95% as much as Nano Banana 2 at 1K and 2K, costs 1.4 times as much as Nano Banana 2 at 4K. Current prices: [Pricing](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-api).
 
 ## Quick start
 
@@ -95,7 +95,7 @@ Point the OpenAI SDK's base URL at `https://api.haryai.com/v1` and your HaryAI k
 
 ### How much does the Nano Banana API cost per image?
 
-Nano Banana 3: 1K $0.0168, 2K $0.0252, 4K $0.0567 (official 1K $0.0336, 2K $0.0504, 4K $0.1134). Nano Banana 2.1: 1K $0.0168, 2K $0.0252, 4K $0.0567 (official 1K $0.0336, 2K $0.0504, 4K $0.1134). Nano Banana 2: 1K $0.0336, 2K $0.0504, 4K $0.0756 (official 1K $0.0672, 2K $0.1008, 4K $0.1512). That is 50% off Google's official price.
+Nano Banana 3: 1K $0.0319, 2K $0.0479, 4K $0.1077 (official 1K $0.0336, 2K $0.0504, 4K $0.1134). Nano Banana 2.1: 1K $0.0168, 2K $0.0252, 4K $0.0567 (official 1K $0.0336, 2K $0.0504, 4K $0.1134). Nano Banana 2: 1K $0.0336, 2K $0.0504, 4K $0.0756 (official 1K $0.0672, 2K $0.1008, 4K $0.1512). Against Google's official price: Nano Banana 3 5% off, Nano Banana 2.1 50% off, Nano Banana 2 50% off.
 
 ### Do I need a Google Cloud or Gemini account?
 
@@ -119,7 +119,7 @@ Any tool that lets you set an OpenAI base URL and type a model name yourself can
 
 ### Nano Banana 3, Nano Banana 2.1 and Nano Banana 2: which should I use?
 
-Nano Banana 3 for new work: it is Google's newest, and words on posters, cards and screens come out as written, in Chinese as well as English. On HaryAI, it costs the same as Nano Banana 2.1 at every size; it costs half as much as Nano Banana 2 at 1K and 2K, costs 75% as much as Nano Banana 2 at 4K. Nano Banana 2.1 and Nano Banana 2 stay for anyone already using them.
+Nano Banana 3 for new work: it is Google's newest, and words on posters, cards and screens come out as written, in Chinese as well as English. On HaryAI, it costs 1.9 times as much as Nano Banana 2.1 at every size; it costs 95% as much as Nano Banana 2 at 1K and 2K, costs 1.4 times as much as Nano Banana 2 at 4K. Nano Banana 2.1 costs less, for large batches. Nano Banana 2.1 and Nano Banana 2 also stay for anyone already using them.
 
 ### Is a failed request charged?
 
