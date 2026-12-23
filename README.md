@@ -155,7 +155,7 @@ Nano Banana: per token. An output image is a fixed number of tokens per size (3 
 |---|---|---|
 | 401 | (empty) | Missing or invalid key |
 | 400 / 503 | `model_not_found` | Model not available to your account / not available now |
-| 403 | `insufficient_user_quota` | Balance too low |
+| 402 | `insufficient_user_quota` | Balance too low |
 
 Details: [docs/image.md](https://haryai.com/docs/image.md).
 
@@ -174,6 +174,6 @@ Details: [docs/image.md](https://haryai.com/docs/image.md).
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-12-23.
+Prices as of 2026-12-24.
 
-<!-- Generated on 2026-12-23 from HaryAI's price catalog and https://haryai.com/docs/image.md. Don't edit by hand. -->
+<!-- Generated on 2026-12-24 from HaryAI's price catalog and https://haryai.com/docs/image.md. Don't edit by hand. -->
